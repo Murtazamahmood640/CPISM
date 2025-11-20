@@ -1,0 +1,31 @@
+ .contact h1{
+    text-align: center;
+    margin-top: 20px;
+ }
+ form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 1px solid;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    background: linear-gradient(135deg,red,rgb(255, 132, 0),red);
+ }
+ form label{
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: white;
+ }
+ form input, form textarea{
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+ }
+ .map{
+    height: 300px;
+    width: 300px;
+    border-radius: 20px ;
+ }
